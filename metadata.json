@@ -1,0 +1,6 @@
+{
+  "name": "مكتبة تعليمات الذكاء الاصطناعي",
+  "description": "تطبيق لجمع وتنظيم تعليمات (Prompts) الذكاء الاصطناعي في صفحة واحدة مع فلاتر وإمكانية الحفظ والتصدير كملف JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
